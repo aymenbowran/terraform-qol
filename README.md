@@ -467,7 +467,7 @@ improvements welcome! areas for enhancement:
 - redis/mongodb support
 - automated testing framework
 - grafana/prometheus monitoring
-- better notification integrations
+- better notification integrations!
 
 ## license
 
